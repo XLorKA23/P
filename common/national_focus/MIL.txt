@@ -1,0 +1,21 @@
+focus_tree = {
+
+	id = National_focus_of_Milena
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = MIL
+		}
+	}
+	
+	focus = {
+		id = MIL_none
+		icon = GFX_surrender_tiny_flag
+		cost = 10
+		x = x
+		y = x
+		completion_reward = { }
+
+}

@@ -1,0 +1,15 @@
+state={
+	id=159
+	name="STATE_159"
+	provinces={
+		607 3641 3780 9584 9600 
+	}
+	manpower=5597704
+	buildings_max_level_factor=1.000
+	state_category=metropolis
+	local_supplies=0.000
+	history={
+		owner = VAS
+		add_core_of = VAS
+	}
+}

@@ -1,0 +1,18 @@
+state={
+	id=52
+	name="STATE_52"
+	resources={
+		aluminium=18.000
+	}
+	provinces={
+		673 692 708 3679 3690 3705 6693 6725 6934 9515 9636 9652 9655 9666 9681 11620 11638 11653 13126 
+	}
+	manpower=2679413
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=8.000
+	history = {
+		owner = STA
+		add_core_of = STA
+	}
+}

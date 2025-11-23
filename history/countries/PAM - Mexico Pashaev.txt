@@ -1,0 +1,43 @@
+capital = 277 # Пехико
+
+oob = "PAM_2019"
+
+set_major = no
+
+set_stability = 0.25
+set_war_support = 0.90
+set_political_power = 50
+
+set_rule = {
+	can_not_declare_war = yes
+	can_send_volunteers = no
+	can_join_factions = no
+}
+
+add_ideas = service_by_requirement
+add_ideas = Amerika_trade
+add_ideas = war_economy
+
+add_ideas = Zapret_art
+add_ideas = PAM_fascist_army_spirit
+
+set_popularities = {
+    INGSOC = 0
+	democratic = 0
+	fascism = 100
+	communism = 0
+	neutrality = 0
+}
+
+set_politics = {
+    ruling_party = fascism
+    elections_allowed = no
+}
+
+create_country_leader = {
+	name = "Ильяс Пашаев"
+	ideology = fascism_ideology
+	picture = "gfx/leaders/PAM_leader_fascism.dds"
+	desc = ""
+	traits = {  }
+}

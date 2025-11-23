@@ -1,0 +1,19 @@
+state={
+	id=6
+	name="STATE_6"
+	resources={
+		steel=4.000
+	}
+	provinces={
+		480 516 3576 6446 6560 6598 
+	}
+	manpower=2947700
+	buildings_max_level_factor=1.000
+	state_category=metropolis
+	local_supplies=0.000
+	history = {
+		owner = APT
+		add_core_of = APT
+		add_core_of = APE
+	}
+}

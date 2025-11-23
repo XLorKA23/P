@@ -1,0 +1,15 @@
+state={
+	id=266
+	name="STATE_266"
+	resources={
+		aluminium=2.000
+		tungsten=2.000
+	}
+	provinces={
+		4580 4637 7602 10385 10768 10837 
+	}
+	manpower=3446250
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=5.000
+}

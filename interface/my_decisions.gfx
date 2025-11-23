@@ -1,0 +1,7 @@
+SpriteTypes = {
+	
+	spriteType = {
+		name = "GFX_decision_cat_generic_PAS"
+		textureFile = "gfx/interface/decisions/decision_cat_generic_PAS.dds"
+	}
+}

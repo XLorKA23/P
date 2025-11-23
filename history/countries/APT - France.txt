@@ -1,0 +1,41 @@
+﻿capital = 16   # Париж
+
+oob = "APT_2019"
+
+set_major = yes
+
+declare_war_on = {
+    target = APE
+    type = civil_war
+}
+
+set_rule = {
+    can_not_declare_war = yes
+    can_send_volunteers = yes
+}
+
+set_popularities = {
+    INGSOC = 70
+	democratic = 0
+	fascism = 15
+	communism = 15
+	neutrality = 0
+}
+
+declare_war_on = {
+    target = APE
+    type = civil_war
+}
+
+set_politics = {
+    ruling_party = INGSOC
+    elections_allowed = no
+}
+
+create_country_leader = {
+    name = "Большой Брат"
+    ideology = Gen-INGSOC
+    picture = "gfx/leaders/APT_leader_INGSOC.dds"
+    desc = "Большой Брат."
+    traits = { }
+}

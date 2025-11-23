@@ -1,0 +1,50 @@
+ideas = {
+
+	country = {
+
+		SHA_Edinstvo = {
+			picture = "GFX_idea_SHA_Edinstvo.dds"
+    		allowed = { always = yes }
+			allowed_civil_war = { always = no }
+    		removal_cost = -1
+
+    		modifier = {
+        		stability_factor = 0.1             # +10% стабильности
+        		drift_defence_factor = 0.25        # +25% защита от смены идеологии
+       			political_power_gain = 0.1         # +0.10 политической власти в день
+				intelligence_agency_defense = 25   # +25 контрразведка
+    		}
+		}
+
+		SHA_Sosedi = {
+			picture = "GFX_idea_SHA_Sosedi"
+			allowed = { always = yes }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+
+			modifier = {
+				army_core_attack_factor = 0.15     # +15% к защите на национальной территории
+            	army_core_defence_factor = 0.15    # +15% к атаке на национальной территории
+            	army_org_factor = 0.05             # +5% к организации армии
+            	stability_factor = -0.15           # -15% к стабильности страны
+            	experience_gain_army = 0.10        # +0.10 армейского опыта в день
+				conscription_factor = 0.02         # +2% Военнообязанного населения
+				war_support_factor = 0.15          # +15% Поддержка войны
+			}
+		}
+
+		SHA_radical_feminism = {
+			picture = "GFX_idea_SHA_radical_feminism"
+			allowed = { always = yes }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.05
+				consumer_goods_expected_value = -0.05
+				political_power_gain = -0.10
+			}
+		}
+	}
+}

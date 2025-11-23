@@ -1,0 +1,33 @@
+state={
+	id=195
+	name="STATE_195"
+	provinces={
+		149 3151 
+	}
+	manpower=2000000
+	buildings_max_level_factor=1.250
+	state_category= megalopolis
+	local_supplies=11.000
+	history={
+		owner = PEP
+		add_core_of = PEP
+		victory_points = {
+			3151 30
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 7
+			arms_factory = 3
+			air_base = 10
+			3151 = {
+				supply_node = 1
+				coastal_bunker = 6
+				bunker = 6
+			}
+			149 = {
+				bunker = 6
+				air_facility = 1
+			}
+		}
+	}
+}

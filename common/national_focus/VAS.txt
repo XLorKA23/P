@@ -1,0 +1,107 @@
+focus_tree = {
+
+	id = National_focus_of_Vasev
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = VAS
+		}
+	}
+
+###############################
+###							###
+###   ЭКОНОМИЧЕСКАЯ ВЕТКА   ###
+###							###
+###############################
+
+	focus = {
+		id = VAS_alcohol
+		icon = GFX_focus_generic_industry_3
+		cost = x
+		x = 1
+		y = 0
+		completion_reward = {
+			add_ideas = VAS_alcohol
+		}
+	}
+
+	focus = {
+		id = VAS_eda
+		icon = GFX_NONE
+		cost = x
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = VAS_alcohol
+		}
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = VAS_medicina
+		icon = GFX_focus_generic_field_hostpital
+		cost = x
+		x = 2
+		y = 1
+		prerequisite = { focus = VAS_alcohol }
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = VAS_medicina
+				bonus = 0.75
+				uses = 2
+				category = hospital_tech
+			}
+		}
+	}
+
+	focus = {
+		id = VAS_alcohol_2
+		icon = GFX_NONE
+		cost = x
+		x = 1
+		y = 2
+		
+		prerequisite = { focus = VAS_eda }
+		prerequisite = { focus = VAS_medicina }
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = VAS_alcohol
+				add_idea = VAS_alcohol_2
+			}
+		}
+	}
+
+#########################
+###					  ###
+###   ВОЕННАЯ ВЕТКА	  ###
+###					  ###
+#########################
+
+	focus = {
+		id = VAS_war
+		icon = GFX_NONE
+		cost = x
+		x = 4
+		y = 0
+
+		available = { has_completed_focus = VAS_alcohol_2 }
+
+		completion_reward = {
+			declare_war_on = {
+				target = APT
+				type = take_core_state
+			}
+			20 = { set_demilitarized_zone = yes }
+			845 = { set_demilitarized_zone = yes }
+			3 = { set_demilitarized_zone = yes }
+			513 = { set_demilitarized_zone = yes }
+			460 = { set_demilitarized_zone = yes }
+		}
+	}
+}

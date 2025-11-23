@@ -1,0 +1,15 @@
+state={
+	id=810
+	name="STATE_810"
+	provinces={
+		222 310 319 341 415 3310 3333 6459 9275 11259 
+	}
+	manpower=600250
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+	history={
+		owner = PEP
+		add_core_of = PEP
+	}
+}

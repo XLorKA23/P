@@ -1,0 +1,18 @@
+state={
+	id=7
+	name="STATE_7"
+	resources={
+		steel=4.000
+	}
+	provinces={
+		68 391 3211 3314 
+	}
+	manpower=4123000
+	buildings_max_level_factor=1.000
+	state_category=metropolis
+	local_supplies=0.000
+	history = {
+		owner = STA
+		add_core_of = STA
+	}
+}

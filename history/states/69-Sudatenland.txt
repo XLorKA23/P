@@ -1,0 +1,18 @@
+state={
+	id=69
+	name="STATE_69"
+	resources={
+		steel=4.000
+	}
+	provinces={
+		424 3418 3585 6470 9555 11432 
+	}
+	manpower=2476250
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+	history = {
+		owner = STA
+		add_core_of = STA
+	}
+}

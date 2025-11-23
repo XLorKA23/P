@@ -1,0 +1,34 @@
+capital = 126   # Шаймарданск
+
+oob = "SHA_2019"
+
+set_major = yes
+
+set_rule = {
+    can_not_declare_war = yes
+}
+
+add_ideas = SHA_Edinstvo
+add_ideas = SHA_Sosedi
+add_ideas = SHA_radical_feminism
+
+set_popularities = {
+    INGSOC = 0
+	democratic = 10
+	fascism = 0
+	communism = 90
+	neutrality = 0
+}
+
+set_politics = {
+    ruling_party = communism
+    elections_allowed = no
+}
+
+create_country_leader = {
+    name = "Максим Шаймарданов"
+    ideology = anti_revisionism
+    picture = "gfx/leaders/SHA_leader_communism.dds"
+    desc = "Любитель СВАГи"
+    traits = { }
+}

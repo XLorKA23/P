@@ -1,0 +1,21 @@
+ideas = {
+
+	country = {
+		
+		PEP_wounded_legion = {
+			desc = "После поражения от Михаила Сучихина нация погрузилась в апатию и раздор. Солдаты сомневаются, офицеры спорят, а народ требует перемен."
+    		name = "Раненый Легион"
+    		picture = "gfx/interface/ideas/idea_PEP_wonded_legion.dds"
+    		allowed = { has_government = fascism }
+    		removal_cost = -1
+
+    		modifier = {
+        		stability_factor = -0.2
+        		war_support_factor = -0.2
+        		political_power_gain = -0.3
+        		communism_drift = 0.015
+        		training_time_factor = 0.1
+			}
+    	}
+	}
+}

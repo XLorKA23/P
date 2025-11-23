@@ -1,0 +1,30 @@
+capital = 797   # Федероград
+
+oob = "ART_2019"
+
+set_major = no
+
+set_rule = {
+    can_not_declare_war = yes
+}
+
+set_popularities = {
+    INGSOC = 0
+	democratic = 90
+	fascism = 0
+	communism = 0
+	neutrality = 10
+}
+
+set_politics = {
+    ruling_party = democratic
+    elections_allowed = no
+}
+
+create_country_leader = {
+    name = "Артём Федечкин"
+    ideology = socialism
+    picture = "gfx/leaders/ART_leader_democratic.dds"
+    desc = "Правитель, Сисадмин))"
+    traits = { }
+}

@@ -1,0 +1,30 @@
+capital = 202   # Николаев
+
+oob = "NIK_2019"
+
+set_major = no
+
+set_rule = {
+    can_not_declare_war = yes
+}
+
+set_popularities = {
+    INGSOC = 0
+	democratic = 80
+	fascism = 5
+	communism = 15
+	neutrality = 0
+}
+
+set_politics = {
+    ruling_party = democratic
+    elections_allowed = no
+}
+
+create_country_leader = {
+    name = "Николай Жуков"
+    ideology = liberalism
+    picture = "gfx/leaders/NIK_leader_democratic.dds"
+    desc = "Правитель, знающий лучше всех защиту."
+    traits = { }
+}

@@ -1,0 +1,23 @@
+state={
+	id=730
+	name="STATE_730"
+	manpower=3426
+	state_category = tiny_island
+
+	history={
+		owner = PAC
+		add_core_of = PAS
+		add_core_of = PAC
+		add_core_of = PAM
+		buildings = {
+			infrastructure = 2
+			373 = {
+				naval_base = 1
+			}
+		}
+	}
+	
+	provinces={ 373 }
+
+	local_supplies=0.0 
+}

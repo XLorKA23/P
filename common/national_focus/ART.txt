@@ -1,0 +1,21 @@
+focus_tree = {
+
+	id = National_focus_of_Artem
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ART
+		}
+	}
+
+	focus = {
+		id = ART_none
+		icon = GFX_surrender_tiny_flag
+		cost = 10
+		x = x
+		y = x
+		completion_reward = { }
+	}
+}

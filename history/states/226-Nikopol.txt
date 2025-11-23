@@ -1,0 +1,18 @@
+state={
+	id=226
+	name="STATE_226"
+	resources={
+		oil=4.000
+	}
+	provinces={
+		453 472 486 6423 9419 9433 9463 9479 11422 11437 11452 11561 11715 
+	}
+	manpower=2391047
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+	history={
+		owner = NIK
+		add_core_of = NIK
+	}
+}

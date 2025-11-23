@@ -1,0 +1,31 @@
+﻿capital = 2   # Рим
+
+oob = "VAS_2019"
+
+set_major = yes
+
+set_rule = {
+    can_not_declare_war = yes
+    can_send_volunteers = no
+}
+
+set_popularities = {
+    INGSOC = 0
+	democratic = 0
+	fascism = 0
+	communism = 0
+	neutrality = 100
+}
+
+set_politics = {
+    ruling_party = neutrality
+    elections_allowed = no
+}
+
+create_country_leader = {
+    name = "Максим Васёв"
+    ideology = despotism
+    picture = "gfx/leaders/VAS_leader_neutrality.dds"
+    desc = "Нейтральный лидер, предпочитающий пиво и дипломатические связи."
+    traits = { }
+}

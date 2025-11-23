@@ -1,0 +1,45 @@
+bookmarks = {
+	bookmark = {
+		name = "Amerika_name"
+		desc = "Amerika_desc"
+		date = 2019.9.1.12
+		picture = "GFX_date_2019_Amerika"
+		default_country = "PAS"
+
+		PAS = {
+			history = "PAS_2019_desc"
+			ideology = neutrality
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		PAC = {
+			history = "PAС_2019_desc"
+			ideology = communism
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		PAM = {
+			history = "PAM_2019_desc"
+			ideology = fascism
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		PAO ={
+			history = "PAO_2019_desc"
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+	}
+}

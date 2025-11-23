@@ -1,0 +1,30 @@
+capital = 195   # Пепелград
+
+oob = "PEP_2019"
+
+set_major = yes
+
+set_rule = {
+    can_not_declare_war = yes
+}
+
+set_popularities = {
+    INGSOC = 0
+	democratic = 0
+	fascism = 55
+	communism = 40
+	neutrality = 5
+}
+
+set_politics = {
+    ruling_party = fascism
+    elections_allowed = no
+}
+
+create_country_leader = {
+    name = "Виталий Пепеляев"
+    ideology = fascism_ideology
+    picture = "gfx/leaders/PEP_leader_fascism.dds"
+    desc = "Авторитарный лидер с сильным влиянием в обществе."
+    traits = { }
+}

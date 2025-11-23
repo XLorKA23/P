@@ -1,0 +1,15 @@
+state={
+	id=87
+	name="STATE_87"
+	provinces={
+		493 548 6401 9508 11428 11515 
+	}
+	manpower=2632000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+	history = {
+		owner = ANK
+		add_core_of = ANK
+	}
+}

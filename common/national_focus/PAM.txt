@@ -1,0 +1,26 @@
+focus_tree = {
+
+	id = National_focus_of_Pashaev_M
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PAM
+		}
+	}
+
+	focus = {
+		id = PAM_war_focus
+		icon = GFX_focus_spa_the_war_of_vengeance
+		cost = 4.3
+		x = 1
+		y = 0
+		completion_reward = {
+			declare_war_on = {
+				target = PAS
+				type = annex_everything
+			}
+		}
+	}
+}

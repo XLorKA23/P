@@ -1,0 +1,15 @@
+state={
+	id=805
+	name="STATE_805"
+	provinces={
+		841 3448 3980 6900 9837 13234 13235 
+	}
+	manpower=262200
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+	history={
+		owner = ART
+		add_core_of = ART
+	}
+}

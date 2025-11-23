@@ -1,0 +1,27 @@
+ideas = {
+
+	country = {
+
+		VAS_alcohol = {
+			picture = ""
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.30
+				army_org_regain = -0.5
+				supply_factor = -0.15
+			}
+		}
+
+		VAS_alcohol_2 = {
+			picture = ""
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.20
+				army_org_regain = -0.3
+				supply_factor = -0.10
+			}
+		}
+	}
+}

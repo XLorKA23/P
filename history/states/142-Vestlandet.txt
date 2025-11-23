@@ -1,0 +1,26 @@
+state={
+	id=142
+	name="STATE_142"
+	resources={
+		chromium=1.000
+		aluminium=10.000
+		coal=5
+	}
+	provinces={
+		21 102 188 199 3090 3093 3096 3180 3188 6114 6118 6204 6216 9047 9127 9135 9216 9227 11100 11206 
+	}
+	manpower=484520
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+	history = {
+		owner = MIL
+		add_core_of = MIL
+		buildings = {
+			4127 = {
+				naval_base = 3
+				coastal_bunker = 3
+			}	
+		}
+	}
+}

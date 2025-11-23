@@ -1,0 +1,43 @@
+capital = 111   # 
+
+oob = "MIH_2019"
+
+set_major = yes
+
+set_rule = {
+    can_not_declare_war = yes
+}
+
+add_ideas = limited_conscription
+add_ideas = limited_exports
+add_ideas = war_economy
+
+add_timed_idea = { idea = MIH_victory_in_war days = 365 }
+add_ideas = MIH_dnk
+add_ideas = MIH_genetic_order
+add_ideas = MIH_techno_centralization
+add_ideas = MIH_price_of_perfection
+
+set_popularities = {
+    INGSOC = 0
+	democratic = 0
+	fascism = 0
+    GENETISM = 100
+	communism = 0
+	neutrality = 0
+}
+
+set_politics = {
+    ruling_party = GENETISM
+    elections_allowed = no
+}
+
+create_country_leader = {
+    name = "Михаил Сучихин"
+    ideology = GENETISM
+    picture = "gfx/leaders/MIH_leader_Genetism.dds"
+    desc = ""
+    traits = { }
+}
+
+release_puppet = MIL

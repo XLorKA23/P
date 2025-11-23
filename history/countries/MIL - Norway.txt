@@ -1,0 +1,38 @@
+capital = 110   # 
+
+oob = "MIL_2019"
+
+set_major = no
+
+set_rule = {
+    can_not_declare_war = yes
+}
+
+add_ideas = volunteer_only
+add_ideas = closed_economy
+add_ideas = tot_economic_mobilisation
+
+add_ideas = MIL_dnk
+
+set_popularities = {
+    INGSOC = 0
+	democratic = 0
+	fascism = 0
+    GENETISM = 100
+    Neo-GENETISM = 0
+	communism = 0
+	neutrality = 0
+}
+
+set_politics = {
+    ruling_party = GENETISM
+    elections_allowed = no
+}
+
+create_country_leader = {
+    name = "Милена"
+    ideology = GENETISM
+    picture = "gfx/leaders/MIL_leader_Genetism.dds"
+    desc = "Государство, созданное Михаилом для генетически «чистых»."
+    traits = { }
+}

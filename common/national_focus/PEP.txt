@@ -1,0 +1,21 @@
+focus_tree = {
+
+	id = National_focus_of_Pepelyaev
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PEP
+		}
+	}
+
+	focus = {
+		id = PEP_none
+		icon = GFX_focus_SOV_zemsky_sobor
+		cost = 10
+		x = 3
+		y = 0
+		completion_reward = { }
+	}
+}

@@ -1,0 +1,30 @@
+﻿capital = 64   # Берлин
+
+oob = "STA_2019"
+
+set_major = yes
+
+set_rule = {
+    can_not_declare_war = yes
+}
+
+set_popularities = {
+    INGSOC = 0
+	democratic = 0
+	fascism = 90
+	communism = 0
+	neutrality = 10
+}
+
+set_politics = {
+    ruling_party = fascism
+    elections_allowed = no
+}
+
+create_country_leader = {
+    name = "Андрей Старцев"
+    ideology = fascism_ideology
+    picture = "gfx/leaders/STA_leader_fascism.dds"
+    desc = "Авторитарный лидер с военным уклоном и экспансионистской политикой."
+    traits = { }
+}

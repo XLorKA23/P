@@ -1,0 +1,16 @@
+state={
+	id=180
+	name="STATE_180"
+	provinces={
+		724 877 3892 6921 6941 9686 9817 11673 11675 11677 
+	}
+	manpower=1904600
+	buildings_max_level_factor=1.000
+	state_category=large_town
+	local_supplies=0.000
+	history = {
+		owner = APE
+		add_core_of = APE
+		add_core_of = APT
+	}
+}

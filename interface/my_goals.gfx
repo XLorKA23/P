@@ -1,0 +1,17 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_goal_PAS_war_chaos"
+		textureFile = "gfx/interface/goals/focus_PAS_war_chaos.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_focus_PAS_def_city_PAC"
+		textureFile = "gfx/interface/goals/focus_PAS_def_city_PAC.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_PAS_def_city_PAM"
+		textureFile = "gfx/interface/goals/focus_PAS_def_city_PAM.dds"
+	}
+}

@@ -1,0 +1,32 @@
+state={
+	id=696
+	name="STATE_696"
+	manpower=37516
+	state_category = small_island
+
+	history={
+		owner = PAS
+		add_core_of = PAS
+		add_core_of = PAC
+		add_core_of = PAM
+		victory_points = {
+			13010 1
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+			13010 = {
+				naval_base = 1
+			}
+		}
+		strategic_state_location = {
+			favorable_approach = 13010
+		}
+	}
+	
+	provinces={
+		13010 
+	}
+
+	local_supplies=0.0 
+}

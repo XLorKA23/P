@@ -1,0 +1,19 @@
+ideas = {
+
+	country = {
+
+    	PAM_fascist_army_spirit = {
+        	picture = "generic_fascist_workers"
+        	removal_cost = -1
+
+        	modifier = {
+        	    conscription = 0.1
+        	    army_org_factor = -0.1
+        	    training_time_army_factor = -0.15
+        	    mobilization_speed = 0.25
+				army_core_attack_factor = -0.15
+				army_core_defence_factor = -0.10
+			}
+        }
+    }
+}

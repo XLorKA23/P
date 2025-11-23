@@ -1,0 +1,20 @@
+state={
+	id=977
+	name="STATE_977"
+	provinces={
+		3262 6496 6500 9431 11419 
+	}
+	resources = {
+		coal=24
+	}
+
+	manpower=1800000
+	buildings_max_level_factor=1.000
+	state_category=metropolis
+	local_supplies=0.000
+	history = {
+		owner = APT
+		add_core_of = APT
+		add_core_of = APE
+	}
+}

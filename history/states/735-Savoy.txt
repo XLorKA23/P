@@ -1,0 +1,15 @@
+state={
+	id=735
+	name="STATE_735"
+	provinces={
+		770 771 3772 6788 9741 11721 11723 11726 11730 11891 
+	}
+	manpower=907500
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+	history={
+		owner = VAS
+		add_core_of = VAS
+	}
+}

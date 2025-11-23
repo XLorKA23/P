@@ -1,0 +1,277 @@
+####################################
+####							####
+#### 	ВОЙНА В АМЕРИКЕ (PAS)	####
+####							####
+####################################
+
+PAS_war_category = {
+
+	PAS_attack_PAM = {
+		icon = "GFX_decision_generic_operation"
+
+		allowed = {
+			tag = PAS
+		}
+
+		visible = {
+			tag = PAS
+			has_war_with = PAM
+		}
+
+		available = {
+			has_completed_focus = PAS_attack_PAM
+		}
+
+		fire_only_once = no
+
+		days_re_enable = 30
+
+		complete_effect = {
+			army_experience = -10
+			add_command_power = -25
+			add_timed_idea = {
+				idea = PAS_attack_PAM_spirit
+				days = 10
+			}
+		}
+
+		ai_will_do = { factor = 10 }
+	}
+
+	PAS_attack_PAC = {
+		icon = "GFX_decision_generic_operation"
+
+		allowed = {
+			tag = PAS
+		}
+
+		visible = {
+			tag = PAS
+			has_war_with = PAC
+		}
+
+		available = {
+			has_completed_focus = PAS_attack_PAC
+		}
+
+		fire_only_once = no
+
+		days_re_enable = 30
+
+		complete_effect = {
+			army_experience = -10
+			add_command_power = -25
+			add_timed_idea = {
+				idea = PAS_attack_PAC_spirit
+				days = 10
+			}
+		}
+
+		ai_will_do = { factor = 10 }
+	}
+}
+
+PAS_visibel_timer = {
+	
+	PAM_timer = {
+		icon = "GFX_RAJ_decision_investment_infra_icon"
+
+		allowed = {
+			tag = PAS
+		}
+
+		visible = {
+			tag = PAS
+		}
+
+		activation = {
+			has_war_with = PAM
+		}
+
+		available = {
+			NOT = {
+				controls_province = 9671
+				controls_province = 9814
+				controls_province = 1562
+				controls_province = 10337
+				controls_province = 7552
+			}
+		}
+
+		fire_only_once = yes
+
+		days_mission_timeout = 90
+
+		is_good = yes
+
+		timeout_effect = {
+			army_experience = 20
+			air_experience = 10
+			add_command_power = 25
+		}
+
+		ai_will_do = { factor = 10000 }
+	}
+	
+	PAC_timer = {
+		icon = "GFX_RAJ_decision_investment_infra_icon"
+
+		allowed = {
+			tag = PAS
+		}
+
+		visible = {
+			tag = PAS
+		}
+
+		activation = {
+			has_war_with = PAC
+		}
+
+		available = {
+			NOT = {
+				controls_province = 7315
+				controls_province = 3775
+				controls_province = 3778
+				controls_province = 3878
+			}
+			OR = {
+				NOT = {
+					controls_province = 6710
+					controls_province = 6890
+					controls_province = 11800
+					controls_province = 6845
+				}
+			}
+		}
+		
+		fire_only_once = yes
+
+		days_mission_timeout = 90
+
+		is_good = yes
+
+		timeout_effect = {
+			army_experience = 20
+			air_experience = 10
+			add_command_power = 25
+		}
+
+		ai_will_do = { factor = 10000 }
+	}
+}
+
+####################################
+####							####
+#### 	ВОЙНА В АМЕРИКЕ (PAM)	####
+####							####
+####################################
+
+PAM_war_category = {
+
+	PAM_war = {
+		icon = "GFX_decision_generic_prepare_civil_war"
+
+		allowed = {
+			tag = PAM
+		}
+
+		visible = {
+			tag = PAM
+		}
+
+		activation = {
+			has_war_with = PAS
+		}
+
+		available = {
+			controls_province = 9671
+			controls_province = 9814
+			controls_province = 1562
+			controls_province = 10337
+			controls_province = 7552
+		}
+		
+		fire_only_once = yes
+
+		days_mission_timeout = 90
+
+		is_good = no
+
+		timeout_effect = {
+			add_ideas = Failed_Offensive
+			add_stability = -0.10
+			add_political_power = -50
+			army_experience = -25
+		}
+		
+		complete_effect = {
+			add_ideas = Successful_Offensive
+			add_stability = 0.10
+			add_political_power = 50
+			army_experience = 100
+		}
+
+		ai_will_do = { factor = 10000 }
+	}
+}
+
+####################################
+####							####
+#### 	ВОЙНА В АМЕРИКЕ (PAC)	####
+####							####
+####################################
+
+PAC_war_category = {
+
+	PAC_war = {
+		icon = "GFX_decision_generic_prepare_civil_war"
+
+		allowed = {
+			tag = PAC
+		}
+
+		visible = {
+			tag = PAC
+		}
+
+		activation = {
+			has_war_with = PAS
+		}
+
+		available = {
+			controls_province = 7315
+			controls_province = 3775
+			controls_province = 3778
+			controls_province = 3878
+			OR = {
+				controls_province = 6710
+				controls_province = 6890
+				controls_province = 11800
+				controls_province = 6845
+			}
+		}
+		
+		fire_only_once = yes
+
+		days_mission_timeout = 90
+
+		is_good = no
+
+		timeout_effect = {
+			add_ideas = Failed_Offensive
+			add_stability = -0.10
+			add_political_power = -50
+			army_experience = -25
+		}
+		
+		complete_effect = {
+			add_ideas = Successful_Offensive
+			add_stability = 0.10
+			add_political_power = 50
+			army_experience = 100
+		}
+
+		ai_will_do = { factor = 10000 }
+	}
+}

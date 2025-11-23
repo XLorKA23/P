@@ -1,0 +1,590 @@
+focus_tree = {
+
+	id = National_focus_of_Pashaev
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PAS
+		}
+	}
+
+	#WAR
+
+	focus = {
+		id = PAS_war_focus
+		icon = GFX_focus_generic_monarchist_sentiment
+		cost = 2.2
+		x = 1
+		y = 0
+		completion_reward = {
+			add_timed_idea = {
+				idea = PAS_war_spirit
+				days = 90
+			}
+		}
+	}
+
+	focus = {
+		id = PAS_defense
+		icon = GFX_focus_generic_home_defense
+		cost = 2.2
+		x = 0
+		y = 1
+		prerequisite = { focus = PAS_war_focus }
+		completion_reward = {
+			add_timed_idea = {
+				idea = PAS_defense_vs_PAC_PAM
+				days = 120
+			}
+		}
+	}
+
+	focus = {
+		id = PAS_logistic
+		icon = GFX_focus_generic_reinforcing_the_supply_network
+		cost = 2.2
+		x = 2
+		y = 1
+		prerequisite = { focus = PAS_war_focus }
+		completion_reward = {
+			add_timed_idea = {
+				idea = PAS_logistic_spirit
+				days = 90
+			}
+			add_political_power = 75
+		}
+	}
+
+	focus = {
+		id = PAS_propaganda
+		icon = GFX_SOV_romanov_reconstruction_ccp_2d_sov_compatibility
+		cost = 10.8
+		x = 1
+		y = 2
+		prerequisite = { focus = PAS_defense }
+		prerequisite = { focus = PAS_logistic }
+		completion_reward = {
+			add_political_power = 100
+			swap_ideas = {
+				remove_idea = PAS_krah
+				add_idea = PAS_krah_2
+			}
+		}
+	}
+
+	focus = {
+		id = PAS_attack_PAM
+		icon = GFX_focus_generic_anti_fascist_diplomacy
+		cost = 2.2
+		x = 0
+		y = 3
+		prerequisite = { focus = PAS_propaganda }
+		available = {
+			PAM = { has_idea = Failed_Offensive}
+		}
+		completion_reward = {
+			set_country_flag = PAS_plan_PAM
+		}
+	}
+
+	focus = {
+		id = PAS_attack_PAC
+		icon = GFX_goal_anti_comintern_pact
+		cost = 2.2
+		x = 2
+		y = 3
+		prerequisite = { focus = PAS_propaganda }
+		available = {
+			PAC = { has_idea = Failed_Offensive}
+		}
+		completion_reward = {
+			set_country_flag = PAS_plan_PAC
+		}
+	}
+
+	focus = {
+		id = PAS_propaganda_2
+		icon = GFX_goal_PAS_war_chaos
+		cost = 2.2
+		x = 1
+		y = 4
+		prerequisite = { focus = PAS_attack_PAM }
+		prerequisite = { focus = PAS_attack_PAC }
+		completion_reward = {
+			PAC = { add_timed_idea = { idea = PAS_enemy_propaganda days = 45 }}
+			PAM = { add_timed_idea = { idea = PAS_enemy_propaganda days = 45 }}
+		}
+	}
+
+	#ECONOMIC
+
+	focus = {
+		id = PAS_logistic_def
+		icon = GFX_focus_FIN_motti_tactics
+		cost = 8.6
+		x = 5
+		y = 0
+
+		available = { has_completed_focus = PAS_propaganda }
+
+		completion_reward = {
+			add_stability = 0.05
+			remove_ideas = PAS_raid
+			add_timed_idea = {
+				idea = PAS_raid_2
+				days = 60
+			}
+		}
+	}
+
+	focus = {
+		id = PAS_def_city_PAC
+		icon = GFX_focus_PAS_def_city_PAC
+		cost = 5
+		x = 4
+		y = 1
+
+		available = {
+			controls_province = 7315
+			controls_province = 6710
+			controls_province = 6890
+			controls_province = 11800
+			controls_province = 6845
+		}
+
+		prerequisite = { focus = PAS_logistic_def }
+
+		completion_reward = {
+			386 = { add_building_construction = {
+					type = bunker
+					level = 3
+					province = 7315
+					instant_build = yes
+				}
+			}
+			393 = { add_building_construction = {
+					type = bunker
+					level = 3
+					province = 6710
+					instant_build = yes
+				} 
+			}
+			261 = { add_building_construction = {
+					type = bunker
+					level = 3
+					province = 6890
+					instant_build = yes
+				} 
+			}
+			360 = { add_building_construction = {
+					type = bunker
+					level = 3
+					province = 11800
+					instant_build = yes
+				} 
+			}
+			360 = { add_building_construction = {
+					type = bunker
+					level = 3
+					province = 6845
+					instant_build = yes
+				} 
+			}
+		}
+	}
+
+	focus = {
+		id = PAS_def_city_PAM
+		icon = GFX_focus_PAS_def_city_PAM
+		cost = 5
+		x = 6
+		y = 1
+
+		available = {
+			controls_province = 9671
+			controls_province = 10337
+			controls_province = 3960
+		}
+
+		prerequisite = { focus = PAS_logistic_def }
+
+		completion_reward = {
+			378 = {
+    			add_building_construction = {
+        			type = bunker
+        			level = 3
+        			province = 9671
+        			instant_build = yes
+				}
+    		}
+			375 = {
+				add_building_construction = {
+					type = bunker
+					level = 3
+					province = 10337
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					province = 3960
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = PAS_economic_boost
+		icon = GFX_focus_generic_economic_recovery
+		cost = 17.2
+		x = 5
+		y = 2
+		
+		# Нельзя отменить после начала
+		cancelable = no
+
+		prerequisite = { focus = PAS_logistic_def }
+
+		completion_reward = {
+			add_ideas = partial_economic_mobilisation
+			add_war_support = 0.05
+			add_political_power = 25
+			swap_ideas = {
+				remove_idea = PAS_krah_2
+				add_idea = PAS_krah_3
+			}
+		}
+	}
+
+	focus = {
+		id = PAS_eda
+		icon = GFX_focus_generic_supply_line 
+		cost = 10
+		x = 6
+		y = 3
+
+		prerequisite = { focus = PAS_economic_boost }
+
+		completion_reward = {
+			add_stability = 0.15
+			add_ideas = PAS_eda_spirit
+		}
+	}
+
+	focus = {
+		id = PAS_stop_isolation
+		icon = GFX_goal_generic_trade
+		cost = 10
+		x = 4
+		y = 3
+
+		available = {
+			NOT = {
+				has_war = yes
+			}
+		}
+
+		prerequisite = { focus = PAS_economic_boost }
+
+		completion_reward = {
+			add_political_power = 100
+			add_ideas = Stop_isolation
+		}
+	}
+
+	#AIR
+
+	focus = {
+		id = PAS_air_mon
+		icon = GFX_focus_NORDIC_mon_selector_airforce
+		cost = 10
+		x = 9
+		y = 0
+
+		available = { has_completed_focus = PAS_economic_boost }
+
+		completion_reward = {
+			add_ideas = PAS_air_support1
+			air_experience = 10
+		}
+	}
+
+	focus = {
+		id = PAS_air_upgrade
+		icon = GFX_focus_NORDIC_mon_capstone_materiel
+		cost = 6.5
+		x = 9
+		y = 1
+
+		prerequisite = { focus = PAS_air_mon }
+
+		available = { has_political_power > 50 }
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = PAS_air_support1
+				add_idea = PAS_air_support2
+			}
+			add_political_power = -50
+		}
+	}
+
+	focus = {
+		id = PAS_air_elite
+		icon = GFX_focus_NORDIC_mon_airforce
+		cost = 5
+		x = 10
+		y = 2
+
+		prerequisite = { focus = PAS_air_upgrade }
+		prerequisite = { focus = PAS_fabric_air_army }
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = PAS_air_support2
+				add_idea = PAS_air_support3
+			}
+		}
+	}
+
+	#PRODUCTION
+
+	focus = {
+		id = PAS_fabric_air_army
+		icon = GFX_focus_NORDIC_mon_civilian
+		cost = 10
+		x = 11
+		y = 1
+
+		prerequisite = { focus = PAS_air_mon }
+		prerequisite = { focus = PAS_army_mon }
+
+		completion_reward = {
+			368 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+			369 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+			816 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = PAS_res_air_army
+		icon = GFX_focus_NORDIC_mon_research
+		cost = 5
+		x = 11
+		y = 3
+
+		prerequisite = { focus = PAS_fabric_air_army }
+		prerequisite = { focus = PAS_air_elite }
+		prerequisite = { focus = PAS_army_elite }
+
+		completion_reward = {
+		
+		}
+	}
+
+	focus = {
+		id = PAS_artillery
+		icon = GFX_focus_NORDIC_mon_selector_materiel
+		cost = 15.8 
+		x = 13
+		y = 4
+
+		prerequisite = { focus = PAS_res_art }
+		prerequisite = { focus = PAS_res_air_army }
+		prerequisite = { focus = PAS_res_army_navy }
+
+		completion_reward = {
+			set_country_flag = PAS_show_super_event
+		}
+	}
+
+	#ARMY
+
+	focus = {
+		id = PAS_army_mon
+		icon = GFX_focus_NORDIC_mon_selector_army
+		cost = 10
+		x = 13
+		y = 0
+
+		available = { has_completed_focus = PAS_economic_boost }
+
+		completion_reward = {
+			add_ideas = PAS_army_support1
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = PAS_army_upgrade
+		icon = GFX_focus_NORDIC_mon_capstone_materiel
+		cost = 6.5
+		x = 13
+		y = 1
+
+		prerequisite = { focus = PAS_army_mon }
+
+		available = { has_political_power > 50 }
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = PAS_army_support1
+				add_idea = PAS_army_support2
+			}
+			add_political_power = -50
+			
+		}
+	}
+
+	focus = {
+		id = PAS_res_art
+		icon = GFX_focus_NORDIC_mon_research
+		cost = 5
+		x = 13
+		y = 3
+
+		prerequisite = { focus = PAS_army_upgrade }
+
+		completion_reward = { }
+	}
+
+	focus = {
+		id = PAS_army_elite
+		icon = GFX_focus_NORDIC_mon_army
+		cost = 5
+		x = 12
+		y = 2
+
+		prerequisite = { focus = PAS_army_upgrade }
+		prerequisite = { focus = PAS_fabric_air_army }
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = PAS_army_support2
+				add_idea = PAS_army_support3
+			}
+		}
+	}
+
+	#NAVY
+
+	focus = {
+		id = PAS_navy_mon
+		icon = GFX_focus_NORDIC_mon_navy
+		cost = 10
+		x = 17
+		y = 0
+
+		available = { has_completed_focus = PAS_economic_boost }
+
+		completion_reward = {
+			add_ideas = PAS_navy_support1
+			navy_experience = 10
+		}
+	}
+
+	focus = {
+		id = PAS_navy_upgrade
+		icon = GFX_focus_NORDIC_mon_capstone_materiel
+		cost = 6.5
+		x = 17
+		y = 1
+
+		prerequisite = { focus = PAS_navy_mon }
+
+		available = { has_political_power > 50 }
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = PAS_navy_support1
+				add_idea = PAS_navy_support2
+			}
+			add_political_power = -50
+		}
+	}
+
+	#PRODUCTION_2
+
+	focus = {
+		id = PAS_stal
+		icon = GFX_focus_NORDIC_mon_capstone_navy
+		cost = 10
+		x = 15
+		y = 1
+		
+		prerequisite = { focus = PAS_army_mon }
+		prerequisite = { focus = PAS_navy_mon }
+		
+		
+		completion_reward = { }
+	}
+
+	focus = {
+		id = PAS_res_army_navy
+		icon = GFX_focus_NORDIC_mon_research
+		cost = 5
+		x = 15
+		y = 3
+
+		prerequisite = { focus = PAS_stal }
+		prerequisite = { focus = PAS_tcar_tank }
+		prerequisite = { focus = PAS_new_navy }
+
+		completion_reward = { }
+	}
+
+	focus = {
+		id = PAS_tcar_tank
+		icon = GFX_focus_NORDIC_mon_materiel
+		cost = 5
+		x = 14
+		y = 2
+
+		prerequisite = { focus = PAS_army_upgrade }
+		prerequisite = { focus = PAS_stal }
+		
+		completion_reward = { }
+	}
+
+	focus = {
+		id = PAS_new_navy
+		icon = GFX_focus_NORDIC_mon_selector_navy
+		cost = 5
+		x = 16
+		y = 2
+
+		prerequisite = { focus = PAS_stal }
+		prerequisite = { focus = PAS_navy_upgrade }
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = PAS_navy_support2
+				add_idea = PAS_navy_support3
+			}
+		}
+	}
+}

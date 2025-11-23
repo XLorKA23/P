@@ -1,0 +1,12 @@
+focus_tree = {
+
+	id = National_focus_of_Erik
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = APE
+		}
+	}
+}

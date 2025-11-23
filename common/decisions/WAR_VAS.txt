@@ -1,0 +1,39 @@
+VAS_war_category = {
+
+	VAS_war = {
+		icon = "GFX_decision_generic_prepare_civil_war"
+
+		allowed = {
+			tag = VAS
+		}
+
+		visible = {
+			tag = VAS
+		}
+
+		activation = {
+			has_completed_focus = VAS_war
+		}
+
+		fire_only_once = yes
+		days_mission_timeout = 45
+		is_good = no
+
+		available = {
+			controls_state = 851
+		}
+
+		timeout_effect = {
+			white_peace = APT
+			add_political_power = -25
+			add_stability = -0.05
+		}
+
+		complete_effect = {
+			white_peace = APT
+			851 = { set_state_owner_to = VAS}
+			add_political_power = 50
+			add_stability = 0.10
+		}
+	}
+}

@@ -1,0 +1,18 @@
+state={
+	id=233
+	name="STATE_233"
+	resources={
+		chromium=18.000
+	}
+	provinces={
+		717 719 735 3717 3720 3760 6736 6738 9691 9694 9696 11668 11681 
+	}
+	manpower=387990
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+	history={
+		owner = PEP
+		add_core_of = PEP
+	}
+}

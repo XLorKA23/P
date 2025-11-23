@@ -1,0 +1,19 @@
+state={
+	id=17
+	name="STATE_17"
+	resources={
+		steel=28.000
+	}
+	provinces={
+		817 3646 3666 6698 9642 9658 11488 11642 
+	}
+	manpower=1517500
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+	history = {
+		owner = APT
+		add_core_of = APT
+		add_core_of = APE
+	}
+}

@@ -1,0 +1,7 @@
+﻿l_russian:
+ PAS_war_category: "Война за объединение"
+ PAS_war:
+ PAM_war_category: "Война за объединение"
+ PAM_war: "Война на истощение"
+ PAC_war_category: "Война за объединение"
+ PAC_war: "Война на истощение"

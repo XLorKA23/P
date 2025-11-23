@@ -1,0 +1,18 @@
+state={
+	id=846
+	name="STATE_846"
+	resources={
+		aluminium=15.000
+	}
+	provinces={
+		773 969 6661 11568 
+	}
+	manpower=160553
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+	history={
+		owner = VAS
+		add_core_of = VAS
+	}
+}

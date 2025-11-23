@@ -1,0 +1,104 @@
+bookmarks = {
+	bookmark = {
+		name = "Europa_name"
+		desc = "Europa_desc"
+		date = 2019.9.1.12
+		picture = "GFX_date_2019_Europa"
+		default_country = "VAS"
+	
+		APT = {
+			history = "APT_2019_desc"
+			ideology = INGSOC
+			ideas={
+			}
+			focuses = {
+			}
+		}
+
+		STA = {
+			history = "STA_2019_desc"
+			ideology = fascism
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		VAS = {
+			history = "VAS_2019_desc"
+			ideology = neutrality
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		PEP = {
+			history = "PEP_2019_desc"
+			ideology = fascism
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		SHA = {
+			history = "SHA_2019_desc"
+			ideology = communism
+			ideas = {
+				SHA_Edinstvo
+				SHA_Sosedi
+			}
+			focuses = {
+			}
+		}
+		MIH = {
+			history = "MIH_2019_desc"
+			ideology = NAZISM
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		NIK = {
+			minor = yes
+			history = "NIK_2019_desc"
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		ART = {
+			minor = yes
+			history = "ART_2019_desc"
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		MIL = {
+			minor = yes
+			history = "MIL_2019_desc"
+			ideology = NAZISM
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		ANK = {
+			minor = yes
+			history = "ANK_2019_desc"
+			ideology = communism
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+	}
+}

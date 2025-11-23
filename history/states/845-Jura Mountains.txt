@@ -1,0 +1,19 @@
+state={
+	id=845
+	name="STATE_845"
+	resources={
+		aluminium=18.000
+	}
+	provinces={
+		6666 6683 9618 9620 9622 9638 11590 13124 
+	}
+	manpower=2067296
+	buildings_max_level_factor=1.000
+	state_category=large_town
+	local_supplies=0.000
+	history = {
+		owner = APT
+		add_core_of = APT
+		add_core_of = APE
+	}
+}

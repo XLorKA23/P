@@ -1,0 +1,22 @@
+state={
+	id=812
+	name="STATE_812"
+	provinces={
+		567 3152 4640 11127 11426 11443 
+	}
+	manpower=275220
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+	history={
+		owner = MIH
+		add_core_of = PEP
+		buildings = {
+			3152 = {
+				naval_base = 3
+				coastal_bunker = 2
+				bunker = 4
+			}
+		}
+	}
+}

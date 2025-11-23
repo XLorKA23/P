@@ -1,0 +1,15 @@
+state={
+	id=798
+	name="STATE_798"
+	provinces={
+		804 919 3807 3862 3964 11826 11839 11844 11897 
+	}
+	manpower=531172
+	buildings_max_level_factor=1.000
+	state_category=large_city
+	local_supplies=0.000
+	history={
+		owner = ART
+		add_core_of = ART
+	}
+}

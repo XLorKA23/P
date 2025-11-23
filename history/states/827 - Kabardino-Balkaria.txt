@@ -1,0 +1,18 @@
+state={
+	id=827
+	name="STATE_827"
+	resources={
+		chromium=17.000
+	}
+	provinces={
+		654 672 772 3653 3656 3658 6674 11599 11664 
+	}
+	manpower=387990
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+	history={
+		owner = PEP
+		add_core_of = PEP
+	}
+}

@@ -1,0 +1,24 @@
+state={
+	id=208
+	name="STATE_208"
+	provinces={
+		70 79 104 6197 9097 9197 11032 11059 11068 11080 11186 
+	}
+	manpower=341819
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+	history = {
+		owner = MIH
+		add_core_of = PEP
+		victory_points = {
+			104 15
+		}
+		buildings = {
+			104 = {
+				naval_base = 6
+				
+			}
+		}
+	}
+}

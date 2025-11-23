@@ -1,0 +1,18 @@
+state={
+	id=221
+	name="STATE_221"
+	resources={
+		steel=33.000
+	}
+	provinces={
+		418 3508 3531 6530 9556 11397 11461 
+	}
+	manpower=2227520
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+	history={
+		owner = NIK
+		add_core_of = NIK
+	}
+}

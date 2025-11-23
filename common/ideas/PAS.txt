@@ -1,0 +1,246 @@
+ideas = {
+
+	country = {
+		
+		PAS_krah = {
+			picture = "GFX_idea_PAS_krah"
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.4
+				political_power_gain = -0.40
+				consumer_goods_expected_value = 0.6
+			}
+		}
+
+		PAS_krah_2 = {
+			picture = "GFX_idea_PAS_krah_2"
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.3
+				political_power_gain = -0.30
+				consumer_goods_expected_value = 0.5
+			}
+		}
+
+		PAS_krah_3 = {
+			picture = "GFX_idea_PAS_krah_3"
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.2
+				political_power_gain = -0.20
+				consumer_goods_expected_value = 0.4
+			}
+		}
+
+		PAS_core_leader = {
+			picture = "GFX_idea_PAS_core_leader"
+			removal_cost = -1
+
+			modifier = {
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+			}
+		}
+
+		PAS_raid = {
+			picture = "GFX_idea_PAS_raid"
+			removal_cost = -1
+
+			modifier = {
+				monthly_population = -0.25
+				army_morale_factor = -0.30
+				army_org_regain = -0.15
+			}
+		}
+
+		PAS_raid_2 = {
+			picture = "GFX_idea_PAS_raid_2"
+			removal_cost = -1
+
+			modifier = {
+				monthly_population = -0.10
+				army_morale_factor = -0.10
+				army_org_regain = -0.05
+			}
+		}
+
+		PAS_war_spirit = {
+			picture = "GFX_idea_PAS_war_spirit"
+			removal_cost = -1
+
+			modifier = {
+				army_org_factor = -0.15
+				army_morale_factor = 0.15
+				training_time_army_factor = -0.25
+				mobilization_speed = 0.10
+				army_attack_factor = -0.15
+				army_defence_factor = 0.25
+			}
+		}
+
+		PAS_defense_vs_PAC_PAM = {
+			picture = ""
+			removal_cost = -1
+
+			targeted_modifier = {
+				tag = PAC
+				attack_bonus_against = -0.10
+				defense_bonus_against = 0.25
+			}
+			targeted_modifier = {
+				tag = PAM
+				attack_bonus_against = -0.10
+				defense_bonus_against = 0.25
+			}
+		}
+
+		PAS_logistic_spirit = {
+			picture = "generic_supply_lines"
+			removal_cost = -1
+
+			modifier = {
+				supply_node_range = 0.20
+			}
+		}
+
+		PAS_eda_spirit = {
+			picture = "GFX_idea_generic_supply_line"
+			removal_cost = -1
+
+			modifier = {
+				army_morale_factor = 0.10
+				supply_node_range = 0.05
+				political_power_gain = -0.10
+			}
+		}
+
+		#AIR
+		PAS_air_support1 = {
+			picture = "NORDIC_airforce_monarchist"
+			removal_cost = -1
+
+			modifier = {
+				experience_gain_air = 0.10
+			}
+		}
+
+		PAS_air_support2 = {
+			picture = "NORDIC_airforce_monarchist"
+			removal_cost = -1
+
+			modifier = {
+				experience_gain_air = 0.15
+			}
+
+			equipment_bonus = {
+				medium_plane_airframe = { build_cost_ic = -0.15 instant = yes }
+				small_plane_airframe = { build_cost_ic = -0.05 instant = yes }
+			}
+		}
+
+		PAS_air_support3 = {
+			picture = "NORDIC_airforce_monarchist"
+			removal_cost = -1
+
+			modifier = {
+				experience_gain_air = 0.20
+				air_ace_generation_chance_factor = 0.25
+				air_defence_factor = 0.10
+				air_bombing_targetting = 0.15
+				air_cas_efficiency = 0.15
+			}
+
+			equipment_bonus = {
+				medium_plane_airframe = { build_cost_ic = -0.20 instant = yes }
+				small_plane_airframe = { build_cost_ic = -0.10 instant = yes }
+			}
+		}
+
+		PAS_army_support1 = {
+			picture = "NORDIC_army_monarchist"
+			removal_cost = -1
+
+			modifier = {
+				experience_gain_army = 0.10
+			}
+		}
+
+		PAS_army_support2 = {
+			picture = "NORDIC_army_monarchist"
+			removal_cost = -1
+
+			modifier = {
+				experience_gain_army = 0.15
+			}
+
+			equipment_bonus = {
+				infantry_equipment = { build_cost_ic = -0.15 instant = yes }
+				support_equipment = { build_cost_ic = -0.05 instant = yes }
+			}
+		}
+
+		PAS_army_support3 = {
+			picture = "NORDIC_army_monarchist"
+			removal_cost = -1
+
+			modifier = {
+				experience_gain_army = 0.20
+				army_attack_factor = 0.15
+				army_defence_factor = 0.10
+				army_org_factor = 0.10
+				army_morale_factor = 0.15
+			}
+
+			equipment_bonus = {
+				infantry_equipment = { build_cost_ic = -0.25 instant = yes }
+				support_equipment = { build_cost_ic = -0.15 instant = yes }
+			}
+		}
+
+		PAS_navy_support1 = {
+			picture = "NORDIC_navy_monarchist"
+			removal_cost = -1
+
+			modifier = {
+				experience_gain_navy = 0.10
+			}
+		}
+
+		PAS_navy_support2 = {
+			picture = "NORDIC_navy_monarchist"
+			removal_cost = -1
+
+			modifier = {
+				experience_gain_navy = 0.15
+			}
+
+			equipment_bonus = {
+				submarine = { build_cost_ic = -0.20 }
+				light_cruiser = { build_cost_ic = -0.15 }
+				ship_hull_heavy = { build_cost_ic = -0.05 }
+			}
+		}
+
+		PAS_navy_support3 = {
+			picture = "NORDIC_navy_monarchist"
+			removal_cost = -1
+
+			modifier = {
+				experience_gain_navy = 0.20
+				navy_max_range_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				navy_screen_defence_factor = 0.10
+				navy_visibility = -0.15
+			}
+
+			equipment_bonus = {
+				submarine = { build_cost_ic = -0.30 }
+				light_cruiser = { build_cost_ic = -0.25 }
+				ship_hull_heavy = { build_cost_ic = -0.15 }
+			}
+		}
+	}
+}

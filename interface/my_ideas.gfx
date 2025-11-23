@@ -1,0 +1,97 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_date_2019_Amerika"
+		textureFile = "gfx/interface/select_date_2019_Amerika.dds"
+	}
+
+	spriteType = {
+		name = "GFX_date_2019_Europa"
+		textureFile = "gfx/interface/select_date_2019_Europa.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SHA_Edinstvo"
+		textureFile = "gfx/interface/ideas/idea_SHA_Edinstvo.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SHA_Sosedi"
+		textureFile = "gfx/interface/ideas/idea_SHA_Sosedi.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SHA_radical_feminism"
+		textureFile = "gfx/interface/ideas/idea_SHA_radical_feminism.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_krah"
+		textureFile = "gfx/interface/ideas/idea_PAS_krah.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_krah_2"
+		textureFile = "gfx/interface/ideas/idea_PAS_krah.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_krah_3"
+		textureFile = "gfx/interface/ideas/idea_PAS_krah.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_eda_spirit"
+		textureFile = "gfx/interface/ideas/idea_PAS_eda_spirit.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_core_leader"
+		textureFile = "gfx/interface/ideas/idea_PAS_core_leader.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_raid"
+		textureFile = "gfx/interface/ideas/idea_PAS_raid.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_raid_2"
+		textureFile = "gfx/interface/ideas/idea_PAS_raid.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_war_spirit"
+		textureFile = "gfx/interface/ideas/idea_PAS_war_spirit.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_defense_vs_PAC_PAM"
+		textureFile = "gfx/interface/ideas/idea_PAS_defense_vs_PAC_PAM.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_attack_PAM_spirit"
+		textureFile = "gfx/interface/ideas/idea_PAS_attack_PAM_spirit.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_attack_PAC_spirit"
+		textureFile = "gfx/interface/ideas/idea_PAS_attack_PAC_spirit.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_PAS_planning_bonus"
+		textureFile = "gfx/interface/ideas/idea_PAS_planning_bonus.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MIH_dnk"
+		textureFile = "gfx/interface/ideas/idea_MIH_dnk.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_MIL_dnk"
+		textureFile = "gfx/interface/ideas/idea_MIL_dnk.dds"
+	}
+}

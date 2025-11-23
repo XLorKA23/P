@@ -1,0 +1,15 @@
+state={
+	id=260
+	name="STATE_260"
+	provinces={
+		413 437 473 510 534 570 3469 3491 3504 3527 3566 3567 6428 6477 6494 6553 6587 6591 9424 9448 9489 9529 9552 9579 11396 11412 11475 11487 11513 11540 
+	}
+	manpower=2567983
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=9.000
+	history={
+		owner = PEP
+		add_core_of = PEP
+	}
+}

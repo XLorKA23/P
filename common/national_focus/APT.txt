@@ -1,0 +1,21 @@
+focus_tree = {
+
+	id = National_focus_of_Aptukov
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = APT
+		}
+	}
+
+	focus = {
+		id = APT_none
+		icon = GFX_surrender_tiny_flag
+		cost = 10
+		x = x
+		y = x
+		completion_reward = { }
+	}
+}
